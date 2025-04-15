@@ -2,7 +2,7 @@
 
 Now that we have created a simple service mock, it is time to look at the support for mock state that is baked into ADDS Mock 2.0.
 
-When writing functional tests, we often rely on mock services to simulate external APIs. They help isolate behavior, test edge cases, and ensure that we're not relying on real infrastructure. But as tests grow more complex, we encounter an essential challenge: the need to manage state.
+When writing functional tests, we often rely on mock services to simulate external APIs. They help isolate behaviour, test edge cases, and ensure that we're not relying on real infrastructure. But as tests grow more complex, we encounter an essential challenge: the need to manage state.
 
 Being able to programmatically control what a mock service returns, based on test setup, is critical for building clear, expressive, and reliable tests. Lets explore why state management in mocks matters, and why configuration-first tools like WireMock make this extremely difficult, if not impossible.
 
