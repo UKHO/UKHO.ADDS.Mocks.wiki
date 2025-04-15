@@ -8,10 +8,9 @@ It is focused solely on providing robust mock support for ADDS Services.
 
 This set of pages walks through creating a mock service using ADDS Mock. ADDS Mock 2.0 makes a departure from the initial version, which used configuration-based mocking. There is an explanation of why we have done this [here.](Why-we're-moving-to-Minimal-API-mocks.md)
 
-1. [Getting started](Getting-started.md)
-2. [Creating a mock service](Creating-a-mock-service.md)
-3. [Mock states](Mock-states.md)
-4. [Overriding mock behaviour](Overriding-mock-behaviour.md)
+1. [Getting started](Getting-started)
+2. [Mock states](Mock-states)
+3. [Overriding mock behaviour](Overriding-mock-behaviour)
 
 ## How do I use it?
 
