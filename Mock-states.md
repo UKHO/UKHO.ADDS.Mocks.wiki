@@ -10,7 +10,7 @@ Being able to programmatically control what a mock service returns, based on tes
 
 Mock state is the ability for a mock server to change its behavior dynamically — not just based on request content, but based on external test setup. For example:
 
-* Simulating an order that exists in one test and does not exist in another
+* Simulating data that should exist in one test and not exist in another
 * Returning a failure on the third request to simulate retries
 * Switching a payment service from "accepted" to "declined"
 
