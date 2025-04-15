@@ -33,7 +33,7 @@ Assert.Equal(200, result.StatusCode);
 When your test can explicitly set the state of the world, it becomes self-documenting:
 
 * You know what the test is doing ("item-created")
-* You know why it’s doing it (simulating an existing item)
+* You know why it’s doing it 
 * You can reuse the same mock server across many projects
 
 Without state, you often end up:
