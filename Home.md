@@ -6,7 +6,7 @@ ADDS Mock was born from the desire to have one centralised set of Mock services 
 
 It is focused solely on providing robust mock support for ADDS Services.
 
-This set of pages walks through creating a mock service using ADDS Mock. ADDS Mock 2.0 makes a departure from the initial version, which used configuration-based mocking. There is an explanation of why we have done this [here.](Why-we're-moving-to-Minimal-API-mocks.md)
+This set of pages walks through creating a mock service using ADDS Mock. ADDS Mock 2.0 makes a departure from the initial version, which used configuration-based mocking. There is an explanation of why we have done this [here.](Why-we're-moving-to-Minimal-API-mocks)
 
 1. [Getting started](Getting-started)
 2. [Mock states](Mock-states)
