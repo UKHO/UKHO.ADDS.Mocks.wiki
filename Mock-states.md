@@ -34,7 +34,7 @@ When your test can explicitly set the state of the world, it becomes self-docume
 
 * You know what the test is doing ("item-created")
 * You know why it’s doing it (simulating an existing item)
-* You can reuse the same mock server across many tests
+* You can reuse the same mock server across many projects
 
 Without state, you often end up:
 
