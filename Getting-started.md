@@ -10,7 +10,7 @@ Clone the repository code, and open ```ADDS-Mock.sln``` in Visual Studio. Build 
 |-------------------------------|-------------|
 | ```UKHO.ADDS.Mocks```               | The ADDS Mock service. You will add your mock services here         |
 | ```UKHO.ADDS.Mocks.LocalHost```     | A .NET Aspire local orchestrator project, whoing how ADDS Mock can be used in an Aspire project. It also provides a very handy way of running ADDS Mock locally, and accessing its UI features.        |
-| ```UKHO.ADDS.Mocks.SampleService``` | A sample service, showing how the bahviour of ADDS Mock can be extended and overriden on a case-by-case basis.         |
+| ```UKHO.ADDS.Mocks.SampleService``` | A sample service, showing how the behaviour of ADDS Mock can be extended and overridden on a case-by-case basis.         |
 | ```UKHO.ADDS.Mocks.Client```        | Contains an HTTP client factory that makes writing tests against ADDS Mock simple.       |
 | ```UnitTestExamples```              | An example of how to use ```UKHO.ADDS.Mocks.Client```      |
 
