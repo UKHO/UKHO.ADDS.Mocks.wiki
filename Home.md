@@ -16,4 +16,4 @@ This set of pages walks through creating a mock service using ADDS Mock. ADDS Mo
 
 ADDS Mock is delivered by means of Git submodule. If you're not familiar with Git submodules, there is a great article on what they are and how to use them [here.](https://github.blog/open-source/git/working-with-submodules/)
 
-Once you have set up the submodule, you can simply add `UKHO.ADDS.Mocks.csproj` to your solution, and start using ADDS Mock. You can deploy it using whatever pipeline or mechanism you have set up - it just becomes part of your project.
+Once you have set up the submodule, you can simply add `UKHO.ADDS.Mocks.csproj` to your solution, and start using ADDS Mock. You can deploy it using whatever pipeline or mechanism you have set up - it just becomes part of your project. You might also want to add a reference to the `UKHO.ADDS.Mocks.Client.csproj` project, which helps in writing tests against the ADDS Mock service.
