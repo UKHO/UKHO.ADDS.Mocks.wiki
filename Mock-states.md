@@ -110,7 +110,7 @@ public class GetFilesEndpoint : ServiceEndpointMock
 }
 ```
 
-Now, if we set the request state to any of these values, the mock will return the appropriate error code. Note that if you need to customise this behaviour (maybe by returning a response body), you can handle the state manually in the mock code. We'll see this in a minute. For now, run the Aspire project and go to the Scalar UI. Find the `/files` endpoint, and click the 'Test Request' button.
+Now, if we set the request state to any of these values, the mock will return the appropriate error code. Note that if you need to customise this behaviour (maybe by returning a response body), you can handle the state manually in the mock code. We'll see how this works in a minute. For now, run the Aspire project and go to the Scalar UI. Find the `/files` endpoint, and click the 'Test Request' button.
 
 ![](Assets/scalar-set-state-in-test.png)
 
