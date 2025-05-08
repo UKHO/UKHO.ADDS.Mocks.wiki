@@ -2,7 +2,7 @@
 
 Now that we have created a simple service mock, it is time to look at the support for mock state that is baked into ADDS Mock 2.0.
 
-When writing functional tests, we often rely on mock services to simulate external APIs. They help isolate behavior, test edge cases, and ensure that we're not relying on real infrastructure. But as tests grow more complex, we encounter an essential challenge: the need to manage state.
+When writing functional tests, we often rely on mock services to simulate external APIs. They help isolate behaviour, test edge cases, and ensure that we're not relying on real infrastructure. But as tests grow more complex, we encounter an essential challenge: the need to manage state.
 
 Being able to programmatically control what a mock service returns, based on test setup, is critical for building clear, expressive, and reliable tests. Lets explore why state management in mocks matters, and why configuration-first tools like WireMock make this extremely difficult, if not impossible.
 
@@ -10,7 +10,7 @@ Being able to programmatically control what a mock service returns, based on tes
 
 Mock state is the ability for a mock server to change its behavior dynamically — not just based on request content, but based on external test setup. For example:
 
-* Simulating an order that exists in one test and does not exist in another
+* Simulating data that should exist in one test and not exist in another
 * Returning a failure on the third request to simulate retries
 * Switching a payment service from "accepted" to "declined"
 
@@ -32,9 +32,9 @@ Assert.Equal(200, result.StatusCode);
 
 When your test can explicitly set the state of the world, it becomes self-documenting:
 
-* You know what the test is doing ("order-created")
-* You know why it’s doing it (simulating an existing order)
-* You can reuse the same mock server across many tests
+* You know what the test is doing ("item-created")
+* You know why it’s doing it 
+* You can reuse the same mock server across many projects
 
 Without state, you often end up:
 
@@ -110,7 +110,7 @@ public class GetFilesEndpoint : ServiceEndpointMock
 }
 ```
 
-Now, if we set the request state to any of these values, the mock will return the appropriate error code. Note that if you need to customise this behaviour (maybe by returning a response body), you can handle the state manually in the mock code. We'll see this in a minute. For now, run the Aspire project and go to the Scalar UI. Find the `/files` endpoint, and click the 'Test Request' button.
+Now, if we set the request state to any of these values, the mock will return the appropriate error code. Note that if you need to customise this behaviour (maybe by returning a response body), you can handle the state manually in the mock code. We'll see how this works in a minute. For now, run the Aspire project and go to the Scalar UI. Find the `/files` endpoint, and click the 'Test Request' button.
 
 ![](Assets/scalar-set-state-in-test.png)
 

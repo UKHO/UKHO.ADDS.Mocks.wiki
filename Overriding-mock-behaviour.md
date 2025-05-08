@@ -21,6 +21,7 @@ internal class Program
 {
     public static async Task Main(string[] args)
     {
+        MockServices.AddServices();
         ServiceRegistry.AddDefinitionState("sample", "get-jpeg");
 
         await MockServer.RunAsync(args);
@@ -28,7 +29,7 @@ internal class Program
 }
 ```
 
-That's all there is to it. You can see that we have defined an extra state too - ```get-jpeg```. 
+That's all there is to it. You can see that we have defined an extra state too - ```get-jpeg```. We could, of course, also add an extra mock service in here that is private to our repo.
 
 If you're using Aspire, change the project reference in the Aspire orchestrator project to reference your new mock project, and start it up. You'll see that it runs as before.
 

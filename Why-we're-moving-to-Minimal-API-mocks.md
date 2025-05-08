@@ -25,11 +25,6 @@ We'll break down why we're switching from WireMock.Net to Minimal API-based mock
 
 ---
 
-## **Code-First vs Config-Based Mock Services: Why Code Wins for Functional Testing**
-
-
-# Code-First vs Config-Based Mock Services: Why Code Wins for Functional Testing
-
 In functional testing, mock services are essential. They let us simulate real service interactions without relying on fragile external dependencies. But how we build those mocks makes a huge difference in test quality, maintainability, and developer experience.
 
 Historically, tools like **WireMock.Net**, and other JSON-based stubbing frameworks have taken a **config-first** approach. But in modern applications, these tools can quickly show their limits.
