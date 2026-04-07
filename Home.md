@@ -1,12 +1,16 @@
 # What is ADDS Mock?
 
-Historically, each of the ADDS services has developed its own stubs or mock services, leading to a profusion of 'test' projects, each of which have to be separately managed, deployed and maintained. 
+Historically, each of the ADDS services has developed its own stubs or mock services, leading to a profusion of 'test' projects, each of which have to be separately managed, deployed and maintained.
 
-ADDS Mock was born from the desire to have one centralised set of Mock services that could be quickly integrated with new or existing services, saving development time and increasing test discoverability and quality.
+ADDS Mock was created with the desire to provide a centralised set of mock services that can be quickly integrated with new or existing services. This helps save development time while improving test discoverability and overall quality.
 
-It is focused solely on providing robust mock support for ADDS Services.
+It is focused solely on providing robust mock support for ADDS services.
 
-This set of pages walks through creating a mock service using ADDS Mock. ADDS Mock 2.0 makes a departure from the initial version, which used configuration-based mocking. There is an explanation of why we have done this [here.](Why-we're-moving-to-Minimal-API-mocks)
+This documentation guides you through the process of creating and using mock services with ADDS Mock.
+
+Version 2.0 represents a shift from the earlier configuration-driven approach to a code-first model using .NET Minimal APIs. The reasoning behind this change is explained [here.](Why-we're-moving-to-Minimal-API-mocks)
+
+ADDS Mock 2.0 is implemented using .NET Minimal APIs and is distributed as a NuGet package, making it simple to integrate and run mock services with minimal setup.
 
 1. [Getting started](Getting-started)
 2. [Mock states](Mock-states)
@@ -14,6 +18,32 @@ This set of pages walks through creating a mock service using ADDS Mock. ADDS Mo
 
 ## How do I use it?
 
-ADDS Mock is delivered by means of Git submodule. If you're not familiar with Git submodules, there is a great article on what they are and how to use them [here.](https://github.blog/open-source/git/working-with-submodules/)
+Consumers can integrate ADDS Mock by creating a new ASP.NET Core Web API project targeting .NET 9 or later and installing the ADDS Mock NuGet package.
 
-Once you have set up the submodule, you can simply add `UKHO.ADDS.Mocks.csproj` to your solution, and start using ADDS Mock. You can deploy it using whatever pipeline or mechanism you have set up - it just becomes part of your project. You might also want to add a reference to the `UKHO.ADDS.Mocks.Client.csproj` project, which helps in writing tests against the ADDS Mock service.
+Once the package is added, the mock services can be started by invoking MockServer from the application entry point.
+
+<b>Example</b>
+
+``` csharp
+public static async Task Main(string[] args)
+{
+    await MockServer.RunAsync(args);
+}
+```
+
+This call bootstraps the application and hosts all mocked services and their corresponding endpoints provided by the package.
+
+## Running the Mock Service
+
+The mock service can be used in multiple ways depending on your needs:
+
+- <b>Run locally</b> for development and debugging
+- <b>Deploy via a pipeline</b> to a shared or hosted environment for integration testing
+  
+## Benefits
+
+This approach:
+
+- Eliminates the need to maintain multiple independent mock implementations
+- Provides a consistent testing experience across teams
+- Enables faster development and more reliable integration testing
